@@ -1,0 +1,32 @@
+
+# Dependencies and build files
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Environment variables
+.env*
+!.env.example
+
+# Legal judgment embeddings - DO NOT UPLOAD
+/data/embeddings/
+/legal_embeddings/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# AI Studio files
+/.aistudio/
+/public/assets/aistudio/
+
+# Backup folders
+/server/backup_domain_fix/
+/server/backup_pre_26k/
+
+# Nested duplicate project
+/lexai-legal-analysis-main/

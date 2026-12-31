@@ -1,0 +1,6 @@
+{
+  "name": "LexAI — Indian Legal Judgment Analysis & Retrieval",
+  "description": "AI-powered Indian legal judgment analysis, leaf-level statutory provision identification, meaning-preserving summaries, and InLegalBERT semantic retrieval.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
